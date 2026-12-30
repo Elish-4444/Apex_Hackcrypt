@@ -1,37 +1,38 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Space_Mono } from "next/font/google";
+import { Barlow_Condensed, IBM_Plex_Mono, Manrope } from "next/font/google";
 import { AppProviders } from "@/lib/providers/app-providers";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-display",
+const manrope = Manrope({
+  variable: "--font-body",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
 });
 
-const spaceMono = Space_Mono({
-  variable: "--font-mono",
+const barlowCondensed = Barlow_Condensed({
+  variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400", "700"],
+  weight: ["600", "700"],
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+  variable: "--font-data",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
 });
 
 export const metadata: Metadata = {
-  title: "VANTAGE — Autonomous Urban Traffic Intelligence | Apex HackCrypt PS-03",
-  description:
-    "Connected urban traffic intelligence, predictive congestion management, adaptive signal optimisation, anti-herding routing, and human-approved emergency corridor engine.",
+  title: "Vantage Command Center — Autonomous Urban Traffic Intelligence",
+  description: "Apex HackCrypt PS-03 operating picture for urban traffic congestion, adaptive signals, anti-herding routing, and emergency corridors.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${spaceMono.variable} dark h-full antialiased`}
+      className={`${manrope.variable} ${barlowCondensed.variable} ${ibmPlexMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <body
-        className="min-h-full bg-[#09090B] text-[#F4F4F5] selection:bg-[#FF244F]/30 selection:text-white"
-        suppressHydrationWarning
-      >
+      <body className="min-h-full bg-background text-foreground" suppressHydrationWarning>
         <AppProviders>{children}</AppProviders>
       </body>
     </html>

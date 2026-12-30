@@ -85,7 +85,7 @@ export function DispatchNavigation({ active, onChange, onOpenAuth }: DispatchNav
             whiteSpace: "nowrap",
           }}
         >
-          {isGov ? "Gov Command" : "Pvt Venue"}
+          {isGov ? "Traffic Cmd" : "Corridor Ops"}
         </span>
         {switchDomain && (
           <button

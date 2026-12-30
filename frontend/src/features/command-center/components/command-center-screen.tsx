@@ -932,7 +932,7 @@ export function CommandCenterScreen() {
                 <div style={{ paddingLeft: '34px' }}>
                   <h4 style={{ margin: '0 0 4px 0', fontSize: '15px', fontWeight: 650, color: 'var(--ink-charcoal)' }}>{region.name}</h4>
                   <p style={{ margin: 0, fontSize: '13.5px', color: 'var(--ink-muted)', lineHeight: 1.45, fontWeight: 500 }}>
-                    {region.tier === 'critical' ? 'Critical pressure levels detected.' : 'Elevated crowd density detected.'} Click to view incident briefing.
+                    {region.tier === 'critical' ? 'Critical congestion detected.' : 'Elevated traffic density detected.'} Click to view corridor briefing.
                   </p>
                 </div>
               </motion.div>
@@ -966,8 +966,8 @@ export function CommandCenterScreen() {
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                   <div>
-                    <h3 style={{ margin: 0, fontSize: '17px', fontWeight: 700, color: 'var(--ink-charcoal)' }}>Nashik Command</h3>
-                    <p style={{ margin: '4px 0 0 0', fontSize: '13px', color: 'var(--ink-muted)', fontWeight: 500 }}>Live monitored hotzones</p>
+                    <h3 style={{ margin: 0, fontSize: '17px', fontWeight: 700, color: 'var(--ink-charcoal)' }}>Traffic Command</h3>
+                    <p style={{ margin: '4px 0 0 0', fontSize: '13px', color: 'var(--ink-muted)', fontWeight: 500 }}>Live monitored arterial corridors</p>
                   </div>
                   <button suppressHydrationWarning onClick={() => setIsControlsOpen(false)} style={{ background: 'var(--surface-bone)', border: '1px solid rgba(0,0,0,0.05)', borderRadius: '50%', cursor: 'pointer', padding: '6px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <X size={14} style={{ color: 'var(--ink-charcoal)' }}/>
@@ -1128,7 +1128,7 @@ export function CommandCenterScreen() {
               Surge Forecast (Estimate)
             </span>
             <span style={{ fontSize: "13px", fontWeight: 500, color: "#E2E8F0" }}>
-              Simulating crowd movement for <strong>+{selectedHorizon} minutes</strong>. Subject to field check.
+              Simulating traffic flow for <strong>+{selectedHorizon} minutes</strong>. Subject to operator approval.
             </span>
           </div>
           <button
@@ -1169,11 +1169,11 @@ export function CommandCenterScreen() {
       {responsePlanOpen && (
         <ConversationalAiPlanningModal
           zoneId={selectedZone?.id ?? "zone-ramkund"}
-          zoneName={selectedZone?.name ?? "Ramkund Sacred Basin"}
+          zoneName={selectedZone?.name ?? "Dadar TT Circle (Arterial Core)"}
           initialTelemetrySummary={
             selectedZone
-              ? `Pressure Index ${selectedZone.pressureIndex}/100 — Status: ${selectedZone.tier.toUpperCase()}`
-              : "Sacred Basin Ghats Peak Choke Alert (6.8 ppl/m²)"
+              ? `Congestion Index ${selectedZone.pressureIndex}/100 — Status: ${selectedZone.tier.toUpperCase()}`
+              : "Dadar TT Southbound Arterial Bottleneck (V/C 0.99)"
           }
           onClose={() => setResponsePlanOpen(false)}
           onAuthorizePlan={() => {

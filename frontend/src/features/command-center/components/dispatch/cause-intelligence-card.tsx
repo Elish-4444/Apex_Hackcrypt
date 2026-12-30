@@ -73,7 +73,7 @@ export function CauseIntelligenceCard({ zoneId, onPlanResponse }: CauseIntellige
           {causeInfo.inferredCauseLabel}
         </div>
         <div style={{ fontSize: "11.5px", color: "var(--ink-muted)", marginTop: "2px" }}>
-          Inferred from CCTV ingress flow & Kumbh astrological schedule.
+          Inferred from CCTV/CV lane flow, GPS probes &amp; downstream signal telemetry.
         </div>
       </div>
 

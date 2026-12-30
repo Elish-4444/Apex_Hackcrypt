@@ -113,8 +113,8 @@ export function AntiHerdingBlueprintModal({
 
       {/* Explanatory text for mentors and judges */}
       <p style={{ fontSize: "12px", lineHeight: 1.5, color: "var(--ink-charcoal)", margin: 0 }}>
-        Pilgrim concentration at <strong>Ramkund Ghat Steps 3 & 4</strong> threatens localized crush breakdown.
-        Vantage autonomously diverts <strong>35% of arriving pilgrims ({divertedCount.toLocaleString()} people)</strong> across the Godavari river to the <strong>Tapovan Mega Staging Grounds</strong>, preventing fatal crowd stampedes and eliminating accommodation deficits.
+        Traffic saturation at <strong>Dadar TT Circle &amp; Mahim Causeway</strong> threatens cascading arterial gridlock.
+        Vantage balances <strong>35% of diverted volume ({divertedCount.toLocaleString()} veh/hr)</strong> across the <strong>BKC–Sion Elevated Link</strong> and <strong>Dharavi Bypass</strong> to avoid herding onto a single alternate road.
       </p>
 
       {/* 3-Stage Visual Transfer Pipeline */}
@@ -130,23 +130,23 @@ export function AntiHerdingBlueprintModal({
           border: "1px solid rgba(0, 0, 0, 0.06)",
         }}
       >
-        {/* Source: Ramkund */}
+        {/* Source: Arterial Bottleneck */}
         <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
           <span style={{ fontSize: "10px", fontWeight: 800, color: "#DC2626", textTransform: "uppercase" }}>
-            Origin: Ramkund Basin
+            Origin: Dadar TT / Mahim
           </span>
           <span style={{ fontSize: "13px", fontWeight: 900, color: "var(--ink-charcoal)" }}>
             {remainingCount.toLocaleString()} <span style={{ fontSize: "10px", color: "var(--ink-muted)" }}>retained</span>
           </span>
           <span style={{ fontSize: "10.5px", color: "#059669", fontWeight: 700 }}>
-            -35% Surge Diverted
+            -35% Flow Balanced
           </span>
           <span style={{ fontSize: "9.5px", color: "var(--ink-muted)" }}>
-            Density: 5.7 → 2.4 ppl/m²
+            V/C Ratio: 0.99 → 0.74
           </span>
         </div>
 
-        {/* Transfer Arrow & Shuttles */}
+        {/* Transfer Arrow & Signal Sync */}
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "2px" }}>
           <div
             style={{
@@ -162,25 +162,25 @@ export function AntiHerdingBlueprintModal({
             }}
           >
             <Bus size={12} />
-            <span>18 Feeder Shuttles</span>
+            <span>4 Green-Wave Nodes</span>
           </div>
           <ArrowRight size={18} style={{ color: "#10B981" }} />
-          <span style={{ fontSize: "9px", color: "var(--ink-muted)" }}>Godavari Outer Ring</span>
+          <span style={{ fontSize: "9px", color: "var(--ink-muted)" }}>BKC–Sion / Dharavi Split</span>
         </div>
 
-        {/* Destination: Tapovan */}
+        {/* Destination: Relief Corridor */}
         <div style={{ display: "flex", flexDirection: "column", gap: "2px", textAlign: "right" }}>
           <span style={{ fontSize: "10px", fontWeight: 800, color: "#059669", textTransform: "uppercase" }}>
-            Target: Tapovan Grounds
+            Target: BKC–Sion Relief
           </span>
           <span style={{ fontSize: "13px", fontWeight: 900, color: "var(--ink-charcoal)" }}>
-            +{divertedCount.toLocaleString()} <span style={{ fontSize: "10px", color: "var(--ink-muted)" }}>diverted</span>
+            +{divertedCount.toLocaleString()} <span style={{ fontSize: "10px", color: "var(--ink-muted)" }}>balanced</span>
           </span>
           <span style={{ fontSize: "10.5px", color: "#059669", fontWeight: 700 }}>
-            15,900 Available Beds
+            Emergency Lane Preserved
           </span>
           <span style={{ fontSize: "9.5px", color: "var(--ink-muted)" }}>
-            Shortage: 0 Beds Deficit
+            Spillover Risk: Low
           </span>
         </div>
       </div>

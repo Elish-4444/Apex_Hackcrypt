@@ -246,7 +246,7 @@ export function ScenarioSimulationBar({
           </div>
 
           <span style={{ fontSize: "11px", color: "var(--ink-muted)", fontWeight: 600 }}>
-            Ramkund Sacred Basin · Mathematical Models Active
+            Dadar TT Circle · Deterministic Traffic Models Active
           </span>
         </div>
 
@@ -502,8 +502,8 @@ export function ScenarioSimulationBar({
             }}
           >
             {antiHerdingActive
-              ? "⚡ Diverting 35% to Tapovan · 18 Shuttles Staged"
-              : "Rebalances surge to Tapovan slack capacity"}
+              ? "⚡ Diverting 35% to BKC–Sion & Dharavi Bypass"
+              : "Distributes surge across parallel relief corridors"}
           </span>
 
           {antiHerdingActive && (

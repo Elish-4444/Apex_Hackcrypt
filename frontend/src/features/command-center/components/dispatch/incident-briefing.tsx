@@ -24,14 +24,14 @@ export function IncidentBriefing({ zone, onClose, onPlanResponse, className, sty
 
   const minutes = zone.timeToBreachMinutes ?? null;
   const velocity = zone.velocityKmH ?? (zone as any).velocity ?? 1.2;
-  const movementPace = velocity < 0.6 ? "Stalled / Standstill" : velocity < 1.5 ? "Slow Walking Flow" : "Steady Movement";
+  const movementPace = velocity < 0.6 ? "Gridlock / Standstill" : velocity < 1.5 ? "Stop-and-Go Flow" : "Moving Arterial";
   const confidence = zone.confidence ?? 0.92;
   const reliabilityText = confidence >= 0.85 ? "High assessment reliability" : "Moderate assessment reliability";
   const bullets = zone.impactBullets && zone.impactBullets.length > 0
     ? zone.impactBullets
     : [
-        `Observed density of ${(zone as { density?: number }).density || 4.2} ppl/m² indicates constrained flow corridor.`,
-        `Real-time pressure index evaluated at ${zone.pressureIndex || 75}%.`,
+        `Observed queue density at ${(zone as { density?: number }).density || 4.2} veh/lane-seg indicates constrained corridor.`,
+        `Real-time traffic pressure index evaluated at ${zone.pressureIndex || 75}%.`,
       ];
 
   return (
@@ -98,17 +98,17 @@ export function IncidentBriefing({ zone, onClose, onPlanResponse, className, sty
       {/* Embedded Cause Intelligence Card without duplicate CTA */}
       <CauseIntelligenceCard zoneId={zone.id} />
 
-      <div className="briefing-measures" aria-label="Zone measurements">
+      <div className="briefing-measures" aria-label="Intersection measurements">
         <div>
           <UsersRound size={18} aria-hidden="true" />
-          <span>Estimated crowd</span>
+          <span>Vehicle volume</span>
           <strong>{(zone.estimatedCrowd || 0).toLocaleString()}</strong>
           <small>{zone.growthRate || "+18% inflow"}</small>
         </div>
         <div>
           <MoveUpRight size={18} aria-hidden="true" />
-          <span>Crowd movement</span>
-          <strong>{zone.movementDirection || "Toward Central Concourse"}</strong>
+          <span>Corridor flow</span>
+          <strong>{zone.movementDirection || "Southbound Arterial"}</strong>
           <small>{movementPace}</small>
         </div>
       </div>
@@ -146,7 +146,7 @@ export function IncidentBriefing({ zone, onClose, onPlanResponse, className, sty
 
       <section className="briefing-source">
         <Database size={15} aria-hidden="true" />
-        <span>Modeled sources: synthetic camera counts, traffic feeds, and field teams</span>
+        <span>Modeled sources: simulated CCTV/CV counts, GPS probes, signal feeds, and emergency beacons</span>
       </section>
 
       <div className="briefing-actions" style={{ position: "relative" }}>

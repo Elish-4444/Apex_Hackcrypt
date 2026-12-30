@@ -1498,7 +1498,7 @@ export function OperationsDashboardView({
           <Shield size={14} style={{ color: "#D9480F" }} />
           <div>
             <div style={{ fontSize: "11px", fontWeight: 800, color: "var(--ink-charcoal)" }}>
-              Nashik Police Command
+              Mumbai Traffic Command
             </div>
             <div style={{ fontSize: "9.5px", color: "var(--ink-muted)" }}>
               Badge: MH-IPS-8841

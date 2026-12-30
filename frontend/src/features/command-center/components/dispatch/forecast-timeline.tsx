@@ -91,9 +91,9 @@ export function ForecastTimeline({ horizons, selectedMinutes, onSelect }: Foreca
       <div className="timeline-status">
         <span className={cn("timeline-mode", !live && "timeline-mode--forecast")}>
           <Radio size={14} aria-hidden="true" />
-          {live ? "LIVE · OBSERVED" : "SIMULATED · DIGITAL TWIN"}
+          {live ? "SIM · CURRENT" : "PREDICTED · DIGITAL TWIN"}
         </span>
-        <strong>{live ? "14:37:00 IST" : `+${selectedMinutes} minutes`}</strong>
+        <strong>{live ? "18:15:00 IST" : `+${selectedMinutes} minutes`}</strong>
       </div>
 
       <div className="timeline-track" style={{ flex: 1 }}>

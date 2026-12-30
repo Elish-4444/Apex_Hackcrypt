@@ -8,10 +8,10 @@ type MapLayerControlProps = {
 };
 
 const items = [
-  { id: "crowd" as const, label: "Crowd", icon: UsersRound },
+  { id: "crowd" as const, label: "Density", icon: UsersRound },
   { id: "traffic" as const, label: "Traffic", icon: Route },
-  { id: "cameras" as const, label: "Public Cameras", icon: Camera },
-  { id: "hotels" as const, label: "Hotels", icon: Building2 },
+  { id: "cameras" as const, label: "CCTV Cameras", icon: Camera },
+  { id: "hotels" as const, label: "Alt Corridors", icon: Building2 },
   { id: "hospitals" as const, label: "Hospitals", icon: Cross },
   { id: "resources" as const, label: "Emergency", icon: Siren },
 ];

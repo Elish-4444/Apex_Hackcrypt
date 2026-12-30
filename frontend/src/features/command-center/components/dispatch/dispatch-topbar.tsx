@@ -17,7 +17,7 @@ export function DispatchTopbar({ query, onQueryChange, results, onSelectResult, 
         <span className="dispatch-brand-mark" aria-hidden="true">V</span>
         <span className="dispatch-brand-copy">
           <strong>Vantage</strong>
-          <small>Dispatch instrument</small>
+          <small>Traffic intelligence</small>
         </span>
       </div>
 
@@ -27,7 +27,7 @@ export function DispatchTopbar({ query, onQueryChange, results, onSelectResult, 
           aria-label="Search analysis area"
           value={query}
           onChange={(event) => onQueryChange(event.target.value)}
-          placeholder="Search a location or incident"
+          placeholder="Search an intersection, corridor, or incident"
         />
         {query ? (
           <button suppressHydrationWarning type="button" className="icon-control" onClick={() => onQueryChange("")} aria-label="Clear search">
@@ -52,11 +52,11 @@ export function DispatchTopbar({ query, onQueryChange, results, onSelectResult, 
       </div>
 
       <div className="dispatch-session">
-        <span className="session-exercise">Synthetic exercise</span>
-        <span className="session-provenance">OBSERVED · SYNTHETIC</span>
+        <span className="session-exercise">Apex HackCrypt PS-03</span>
+        <span className="session-provenance">SIMULATED · DIGITAL TWIN</span>
         <div className="live-status" aria-label="Live data">
           <span className="live-beacon" aria-hidden="true" />
-          <strong>Live 14:37 IST</strong>
+          <strong>Sim 18:15 IST</strong>
         </div>
         <span className="session-time"><Clock3 size={14} aria-hidden="true" />Delay 18s</span>
         <span className="session-seed">Seed: {seed}</span>
@@ -85,7 +85,7 @@ export function DispatchTopbar({ query, onQueryChange, results, onSelectResult, 
           </button>
         )}
         <button suppressHydrationWarning type="button" className="city-switcher" aria-label="Change operational area">
-          Nashik — Simhastha <ChevronDown size={14} aria-hidden="true" />
+          Mumbai — WEH / BKC <ChevronDown size={14} aria-hidden="true" />
         </button>
         <button suppressHydrationWarning type="button" className="icon-control" aria-label={`Exercise parameters, synthetic seed ${seed}`}>
           <SlidersHorizontal size={17} aria-hidden="true" />
