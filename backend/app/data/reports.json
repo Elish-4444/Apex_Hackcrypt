@@ -1,0 +1,93 @@
+[
+  {
+    "reportId": "rep-2026-001",
+    "incidentId": "inc-shahi-snan-1",
+    "incidentName": "Shahi Snan Primary Ghat Surge & Green Corridor Activation",
+    "organizationId": "gov-police-nashik",
+    "environment": "open_public",
+    "startTime": "2026-09-18T04:00:00Z",
+    "endTime": "2026-09-18T18:30:00Z",
+    "peakCrowdCount": 84200,
+    "peakDensitySqm": 7.1,
+    "criticalAlertCount": 4,
+    "authorizedStrategies": [
+      "Staggered Hold-and-Release Gates at Ramkund Concourse",
+      "Dynamic Ambulance Green Corridor along Trimbak Road",
+      "Panchavati One-Way Pedestrian Loop Deployment"
+    ],
+    "operatorBadgeId": "MH-PUM-8841 (Dy. Comm. Rajesh Mane)",
+    "summaryExecutive": "Crowd buildup at primary ghat reached severe surge levels at 07:15 IST due to auspicious snan window. Coordinated loop diversions were deployed, safely clearing arterial bottleneck points in 42 minutes without incident.",
+    "timelineChronology": [
+      {
+        "timestamp": "04:30 IST",
+        "description": "City cameras flagged rapid crowd buildup at Panchavati bridge.",
+        "source": "telemetry"
+      },
+      {
+        "timestamp": "05:15 IST",
+        "description": "Duty Officer authorized response plan: Hold-and-Release Gates.",
+        "source": "operator"
+      },
+      {
+        "timestamp": "06:40 IST",
+        "description": "Medical emergency unit requested green corridor for critical transport.",
+        "source": "telemetry"
+      },
+      {
+        "timestamp": "07:22 IST",
+        "description": "Field teams rerouted general egress to Ramsetu axis; crowd flow returned to safe levels.",
+        "source": "ai_planner"
+      },
+      {
+        "timestamp": "18:30 IST",
+        "description": "Operational debrief signed off by Deputy Commissioner.",
+        "source": "operator"
+      }
+    ],
+    "complianceSignoff": {
+      "signedBy": "Rajesh Mane, IPS",
+      "signedAt": "2026-09-18T19:00:00Z",
+      "digestHash": "sha256-e9b441f92e2ca9b014389f4bce811d"
+    }
+  },
+  {
+    "reportId": "rep-2026-002",
+    "incidentId": "inc-protest-collectorate",
+    "incidentName": "Highway Junction Congestion Containment",
+    "organizationId": "gov-police-nashik",
+    "environment": "open_public",
+    "startTime": "2026-08-12T09:00:00Z",
+    "endTime": "2026-08-12T16:00:00Z",
+    "peakCrowdCount": 14500,
+    "peakDensitySqm": 4.2,
+    "criticalAlertCount": 2,
+    "authorizedStrategies": [
+      "Perimeter Traffic Bypass Diversion",
+      "Buffer Staging at Outer Ring Road"
+    ],
+    "operatorBadgeId": "MH-IPS-8824 (A. Shinde)",
+    "summaryExecutive": "Peaceful tractor demonstration contained with zero injuries. Traffic flow diverted to Outer Bypass with average delay under 14 minutes.",
+    "timelineChronology": [
+      {
+        "timestamp": "09:30 IST",
+        "description": "Arrival of tractor convoy at Collectorate intersection.",
+        "source": "telemetry"
+      },
+      {
+        "timestamp": "10:15 IST",
+        "description": "Traffic division activated peripheral diversion signals.",
+        "source": "operator"
+      },
+      {
+        "timestamp": "15:45 IST",
+        "description": "Demonstration dispersed peacefully; road reopening completed.",
+        "source": "operator"
+      }
+    ],
+    "complianceSignoff": {
+      "signedBy": "A. Shinde, IPS",
+      "signedAt": "2026-08-12T17:00:00Z",
+      "digestHash": "sha256-f8a12bc937401d4481c49e29a993bf"
+    }
+  }
+]

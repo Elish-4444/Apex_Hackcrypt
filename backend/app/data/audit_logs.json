@@ -1,0 +1,49 @@
+{
+  "thresholds": {
+    "criticalDensityThreshold": 4.5,
+    "dwellTimeMinutes": 12,
+    "soundDecibelLimit": 92
+  },
+  "logs": [
+    {
+      "id": "LOG-92401",
+      "timestamp": "2026-09-24 21:05:12 IST",
+      "operatorId": "IPS-8824 (A. Shinde)",
+      "action": "Authorize AI Response Strategy Alpha (Radial Surge Dispersal)",
+      "resource": "ZONE-RAMKUND-GHATS",
+      "clearanceRequired": "L3-Executive",
+      "cryptoSignature": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "AUTHORIZED"
+    },
+    {
+      "id": "LOG-92402",
+      "timestamp": "2026-09-24 20:58:34 IST",
+      "operatorId": "TPD-104 (R. Kulkarni)",
+      "action": "Enforce Signal Cycle Hold (90s Red on Ingress Lanes)",
+      "resource": "INTERSECTION-OLD-AGRA-RD",
+      "clearanceRequired": "L2-Tactical",
+      "cryptoSignature": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+      "status": "AUTHORIZED"
+    },
+    {
+      "id": "LOG-92403",
+      "timestamp": "2026-09-24 20:49:05 IST",
+      "operatorId": "APOLLO-SEC-09 (M. Verma)",
+      "action": "Declare Ambulance Bay Green Corridor Emergency Protocol",
+      "resource": "APOLLO-CAMPUS-BAY-2",
+      "clearanceRequired": "L2-Tactical",
+      "cryptoSignature": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "status": "AUTHORIZED"
+    },
+    {
+      "id": "LOG-92404",
+      "timestamp": "2026-09-24 20:31:18 IST",
+      "operatorId": "EXT-VOLUNTEER-4",
+      "action": "Attempted Force Barricade Cordon Release without Executive Stamp",
+      "resource": "LAXMAN-JHULA-ACCESS",
+      "clearanceRequired": "L3-Executive",
+      "cryptoSignature": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+      "status": "BLOCKED"
+    }
+  ]
+}

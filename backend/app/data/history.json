@@ -1,0 +1,37 @@
+[
+  {
+    "id": "hist-001",
+    "title": "Shahi Snan Day 1 — Simhastha Kumbh 2026",
+    "type": "festival",
+    "siteName": "Nashik Ramkund Sacred Basin",
+    "dateStart": "2026-09-18",
+    "dateEnd": "2026-09-19",
+    "totalFootfallEstimate": 420000,
+    "maxPressureIndex": 94,
+    "status": "resolved",
+    "reportId": "rep-2026-001"
+  },
+  {
+    "id": "hist-002",
+    "title": "Farmers Union Peaceful Demonstration",
+    "type": "protest",
+    "siteName": "District Collectorate Highway Junction",
+    "dateStart": "2026-08-12",
+    "dateEnd": "2026-08-12",
+    "totalFootfallEstimate": 14500,
+    "maxPressureIndex": 78,
+    "status": "resolved",
+    "reportId": "rep-2026-002"
+  },
+  {
+    "id": "hist-003",
+    "title": "Regional Cricket Finals Fan March",
+    "type": "commercial_gathering",
+    "siteName": "Mahatma Gandhi Road Axis",
+    "dateStart": "2026-07-04",
+    "dateEnd": "2026-07-04",
+    "totalFootfallEstimate": 38000,
+    "maxPressureIndex": 71,
+    "status": "archived"
+  }
+]

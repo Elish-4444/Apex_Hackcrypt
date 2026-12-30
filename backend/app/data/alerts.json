@@ -1,0 +1,54 @@
+[
+  {
+    "id": "alert-001",
+    "title": "Sacred Basin Ghats Peak Choke Alert",
+    "category": "crowd_density",
+    "severity": "critical",
+    "timestamp": "14:32 IST",
+    "locationName": "Ramkund Sacred Basin — Ghat Steps 3 & 4",
+    "zoneId": "zone-ramkund",
+    "metricCurrent": 6.8,
+    "metricThreshold": 4.5,
+    "metricUnit": "ppl/m²",
+    "status": "active"
+  },
+  {
+    "id": "alert-002",
+    "title": "East Arterial Axis Congestion Hold",
+    "category": "road_blockage",
+    "severity": "warning",
+    "timestamp": "14:35 IST",
+    "locationName": "Panchavati Road Junction & Malviya Chowk",
+    "zoneId": "zone-ramkund",
+    "metricCurrent": 88,
+    "metricThreshold": 75,
+    "metricUnit": "% capacity",
+    "status": "active"
+  },
+  {
+    "id": "alert-003",
+    "title": "Transit Evacuation Choke at West Exit B",
+    "category": "egress_choke",
+    "severity": "warning",
+    "timestamp": "14:38 IST",
+    "locationName": "Godavari North Concourse",
+    "zoneId": "zone-rail",
+    "metricCurrent": 5.2,
+    "metricThreshold": 4.0,
+    "metricUnit": "ppl/m²",
+    "status": "acknowledged"
+  },
+  {
+    "id": "alert-004",
+    "title": "CCTV Node #14 Signal Fluctuation",
+    "category": "camera_offline",
+    "severity": "informational",
+    "timestamp": "14:20 IST",
+    "locationName": "Old Bridge Sector A",
+    "zoneId": "zone-gangapur",
+    "metricCurrent": 12,
+    "metricThreshold": 25,
+    "metricUnit": "fps",
+    "status": "resolved"
+  }
+]

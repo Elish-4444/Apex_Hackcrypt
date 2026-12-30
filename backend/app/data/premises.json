@@ -1,0 +1,80 @@
+[
+  {
+    "id": "site-apollo-nashik",
+    "name": "Apollo Super Specialty Campus Nashik",
+    "organizationId": "org-apollo-health",
+    "category": "indoor_facility",
+    "locationCoordinates": [73.7898, 19.9975],
+    "address": "Mumbai-Agra Highway, Panchavati Outskirts, Nashik",
+    "buildings": [
+      {
+        "id": "bldg-emergency-trauma",
+        "name": "Trauma & Emergency Care Center",
+        "siteId": "site-apollo-nashik",
+        "address": "Block A, Apollo Campus",
+        "floors": [
+          {
+            "floorId": "floor-ground-trauma",
+            "floorNumber": 0,
+            "label": "Ground Floor — Triage & Ambulance Bay",
+            "zones": [
+              {
+                "id": "zone-amb-bay",
+                "name": "Ambulance Arrival Deck",
+                "capacityMax": 80,
+                "currentDensity": 1.4,
+                "status": "nominal",
+                "cameraIds": ["cam-amb-01", "cam-amb-02"],
+                "sensorIds": ["sens-turnstile-01"]
+              },
+              {
+                "id": "zone-triage-lobby",
+                "name": "Primary Triage Waiting Lobby",
+                "capacityMax": 150,
+                "currentDensity": 3.9,
+                "status": "elevated",
+                "cameraIds": ["cam-triage-01"],
+                "sensorIds": ["sens-ir-triage"]
+              }
+            ],
+            "evacuationRoutes": [
+              {
+                "id": "evac-bay-east",
+                "label": "Direct Concourse to Secondary Ward",
+                "flowCapacityPerHour": 1800,
+                "recommended": true,
+                "pathSvgCoordinates": "M 50 150 L 250 150 L 450 80"
+              }
+            ]
+          },
+          {
+            "floorId": "floor-level-1-icu",
+            "floorNumber": 1,
+            "label": "Level 1 — Critical Care Units",
+            "zones": [
+              {
+                "id": "zone-icu-corridor",
+                "name": "ICU Access Hallway",
+                "capacityMax": 40,
+                "currentDensity": 0.6,
+                "status": "nominal",
+                "cameraIds": ["cam-icu-01"],
+                "sensorIds": []
+              }
+            ],
+            "evacuationRoutes": [
+              {
+                "id": "evac-stairwell-north",
+                "label": "Fire Stairwell North Egress",
+                "flowCapacityPerHour": 900,
+                "recommended": true,
+                "pathSvgCoordinates": "M 400 50 L 400 350"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "openZones": []
+  }
+]

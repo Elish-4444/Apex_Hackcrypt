@@ -1,0 +1,145 @@
+[
+  {
+    "id": "INC-2026-0924-A1",
+    "title": "Ramkund Sacred Basin Surge & Chokepoint",
+    "zone": "Ramkund Sacred Basin (Sector 1-4)",
+    "severity": "critical",
+    "crowdCount": 18400,
+    "peakDensity": 6.8,
+    "startTime": "20:45 IST",
+    "status": "Active Deployment",
+    "selectedStrategy": "Radial Surge Dispersal & Laxman Jhula Bypass",
+    "directives": [
+      {
+        "id": "DIR-P101",
+        "agency": "police",
+        "callsign": "EAGLE-1",
+        "frequency": "156.800 MHz (Tactical VHF)",
+        "leadUnit": "RAF Batt. 4",
+        "unitCount": 45,
+        "location": "Laxman Jhula & Tapovan Footbridge",
+        "action": "Establish 4-tier barricade cordon; enforce one-way counter-clockwise flow into Tapovan egress",
+        "status": "executing",
+        "milestoneChecked": true,
+        "timestamp": "20:52 IST"
+      },
+      {
+        "id": "DIR-P102",
+        "agency": "police",
+        "callsign": "PANTHER-3",
+        "frequency": "156.825 MHz",
+        "leadUnit": "City Traffic Police Reserve",
+        "unitCount": 28,
+        "location": "Panchavati Temple Archway Choke",
+        "action": "Deploy 12 static megaphone marshals to direct ingress crowd away from river steps",
+        "status": "staged",
+        "milestoneChecked": true,
+        "timestamp": "20:58 IST"
+      },
+      {
+        "id": "DIR-T201",
+        "agency": "traffic",
+        "callsign": "TRAFFIC-CONTROL",
+        "frequency": "412.150 MHz",
+        "leadUnit": "TPD Division North",
+        "unitCount": 18,
+        "location": "Panchavati Main Arterial & Old Agra Rd",
+        "action": "Force signal hold (90s Red on inward lanes); divert non-emergency traffic to Outer Ring Bypass",
+        "status": "executing",
+        "milestoneChecked": true,
+        "timestamp": "20:55 IST"
+      },
+      {
+        "id": "DIR-TR301",
+        "agency": "transit",
+        "callsign": "MSRTC-STAGE",
+        "frequency": "Fleet Channel 4",
+        "leadUnit": "MSRTC City Bus Command",
+        "unitCount": 24,
+        "location": "Tapovan Open Depot",
+        "action": "Stage 24 electric shuttle buses to provide immediate free return loops to Nashik Road Railway",
+        "status": "en-route",
+        "milestoneChecked": false,
+        "timestamp": "21:05 IST"
+      },
+      {
+        "id": "DIR-M401",
+        "agency": "medical",
+        "callsign": "MEDIC-CORRIDOR-1",
+        "frequency": "EMS Priority 108",
+        "leadUnit": "Civil Hospital & Apollo Trauma",
+        "unitCount": 8,
+        "location": "Subhash Bridge - District Hospital Link",
+        "action": "Lock dedicated Green Corridor; reserve 25 priority buffer trauma beds at Apollo Specialty",
+        "status": "secured",
+        "milestoneChecked": true,
+        "timestamp": "20:50 IST"
+      }
+    ]
+  },
+  {
+    "id": "INC-2026-0924-B4",
+    "title": "Nashik Road Railway Station Ingress Congestion",
+    "zone": "Nashik Road Concourse & FOB 2",
+    "severity": "warning",
+    "crowdCount": 11200,
+    "peakDensity": 4.6,
+    "startTime": "21:10 IST",
+    "status": "Containment Ongoing",
+    "selectedStrategy": "Staggered Platform Turnstile Metering",
+    "directives": [
+      {
+        "id": "DIR-P201",
+        "agency": "police",
+        "callsign": "RPF-CENTRAL",
+        "frequency": "Rail Tactical 1",
+        "leadUnit": "Railway Protection Force",
+        "unitCount": 30,
+        "location": "Platform 1 & Main Concourse",
+        "action": "Station personnel at foot overbridges to prevent cross-flow collisions",
+        "status": "executing",
+        "milestoneChecked": true,
+        "timestamp": "21:14 IST"
+      },
+      {
+        "id": "DIR-TR302",
+        "agency": "transit",
+        "callsign": "METRO-INGRESS",
+        "frequency": "Station Master Dispatch",
+        "leadUnit": "Turnstile Automation Desk",
+        "unitCount": 6,
+        "location": "Main Entry Turnstile Gates A-H",
+        "action": "Throttle ticket gate throughput to 45 passengers/min to avoid concourse crush",
+        "status": "dispatched",
+        "milestoneChecked": false,
+        "timestamp": "21:18 IST"
+      }
+    ]
+  },
+  {
+    "id": "INC-2026-0924-C2",
+    "title": "Apollo Hospital Emergency Ambulance Bay Choke",
+    "zone": "Apollo Health Campus — Ingress Bay",
+    "severity": "warning",
+    "crowdCount": 1400,
+    "peakDensity": 3.8,
+    "startTime": "21:22 IST",
+    "status": "Active Deployment",
+    "selectedStrategy": "Ambulance Bay Security Cordon & Visitor Diversion",
+    "directives": [
+      {
+        "id": "DIR-M402",
+        "agency": "medical",
+        "callsign": "APOLLO-MARSHAL-1",
+        "frequency": "Internal Security 458.0",
+        "leadUnit": "Campus Security & Triage",
+        "unitCount": 14,
+        "location": "Ambulance Entry Gate 2",
+        "action": "Clear unauthorized visitor vehicles; maintain 100% barrier-free route for incoming trauma ambulances",
+        "status": "executing",
+        "milestoneChecked": true,
+        "timestamp": "21:25 IST"
+      }
+    ]
+  }
+]
