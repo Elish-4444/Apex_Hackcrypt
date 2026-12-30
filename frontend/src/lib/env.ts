@@ -41,7 +41,7 @@ export const clientEnv = parseClientEnv({
   NEXT_PUBLIC_USE_MOCK_DATA: process.env.NEXT_PUBLIC_USE_MOCK_DATA,
   NEXT_PUBLIC_BACKEND_API_URL:
     process.env.NEXT_PUBLIC_BACKEND_API_URL === undefined
-      ? "http://localhost:8000"
+      ? "http://localhost:8000/api/v1"
       : process.env.NEXT_PUBLIC_BACKEND_API_URL,
   NEXT_PUBLIC_BACKEND_WS_URL:
     process.env.NEXT_PUBLIC_BACKEND_WS_URL === undefined
