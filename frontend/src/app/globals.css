@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--obsidian);
+  --color-foreground: var(--ink-primary);
+  --font-sans: var(--font-display), system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+  --color-border: var(--border-muted);
+  --color-input: var(--surface-2);
+  --color-ring: var(--crimson);
+  --color-primary: var(--emerald);
+  --color-primary-foreground: #052e16;
+  --color-muted: var(--surface-2);
+  --color-muted-foreground: var(--ink-muted);
+  --color-card: var(--surface-1);
+  --color-card-foreground: var(--ink-primary);
+  --color-popover: var(--surface-2);
+  --color-popover-foreground: var(--ink-primary);
+  --color-destructive: var(--crimson);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+}
+
+:root {
+  --obsidian: #09090b;
+  --surface-1: #111114;
+  --surface-2: #18181b;
+  --surface-3: #1f1f24;
+  --border-muted: #27272a;
+  --border-strong: #3f3f46;
+  --ink-primary: #f4f4f5;
+  --ink-secondary: #a1a1aa;
+  --ink-muted: #71717a;
+  --crimson: #ff244f;
+  --crimson-soft: rgba(255, 36, 79, 0.14);
+  --emerald: #10b981;
+  --emerald-soft: rgba(16, 185, 129, 0.14);
+  --amber: #f59e0b;
+  --amber-soft: rgba(245, 158, 11, 0.14);
+  --slate-watch: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--obsidian);
+  color: var(--ink-primary);
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+/* Subtle tactical scanlines overlay — restrained, never obscures text */
+.vantage-scanlines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.015) 0px,
+    rgba(255, 255, 255, 0.015) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Restrained custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* MapLibre dark-mode control polishing */
+.maplibregl-ctrl-group {
+  background: #111114 !important;
+  border: 1px solid #27272a !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+}
+.maplibregl-ctrl-group button {
+  color: #e4e4e7 !important;
+}
+.maplibregl-ctrl-group button:hover {
+  background: #1f1f24 !important;
+}
+.maplibregl-ctrl-attrib {
+  background: rgba(9, 9, 11, 0.78) !important;
+  color: #71717a !important;
+  font-size: 9px !important;
+}
+.maplibregl-ctrl-attrib a {
+  color: #a1a1aa !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

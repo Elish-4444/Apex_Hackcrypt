@@ -1,0 +1,436 @@
+[
+  {
+    "id": 660313546,
+    "lat": 19.9916904,
+    "lon": 73.7440608,
+    "type": "hotel",
+    "name": "Ginger"
+  },
+  {
+    "id": 661117270,
+    "lat": 19.9855886,
+    "lon": 73.7218827,
+    "type": "hotel",
+    "name": "Hotel Gurukrupa"
+  },
+  {
+    "id": 1671916233,
+    "lat": 20.0045975,
+    "lon": 73.8028584,
+    "type": "hotel",
+    "name": "Hotel Sri Jai Palace"
+  },
+  {
+    "id": 1671916246,
+    "lat": 20.0043475,
+    "lon": 73.8037255,
+    "type": "hospital",
+    "name": "MGV's KBH Dental College &  Hospital"
+  },
+  {
+    "id": 1671920721,
+    "lat": 19.9939341,
+    "lon": 73.7978393,
+    "type": "hotel",
+    "name": "Hotel Dwarka"
+  },
+  {
+    "id": 1671948405,
+    "lat": 19.9775555,
+    "lon": 73.778681,
+    "type": "hotel",
+    "name": "Surya"
+  },
+  {
+    "id": 1672909420,
+    "lat": 19.9579121,
+    "lon": 73.7591024,
+    "type": "hotel",
+    "name": "Shivsagar Hotel"
+  },
+  {
+    "id": 1672910615,
+    "lat": 19.9526629,
+    "lon": 73.7550346,
+    "type": "hotel",
+    "name": "Hotel Express Inn"
+  },
+  {
+    "id": 2231614174,
+    "lat": 20.0056431,
+    "lon": 73.779722,
+    "type": "police",
+    "name": "Sarkarwada Police Station, Gangapur Road"
+  },
+  {
+    "id": 3052028467,
+    "lat": 19.9572685,
+    "lon": 73.7543387,
+    "type": "hotel",
+    "name": "The Gateway Hotel",
+    "operator": "Taj Group",
+    "address": "MIDC Ambad, Mumbai Agra Road",
+    "phone": "+912536604499"
+  },
+  {
+    "id": 3053925694,
+    "lat": 19.9826086,
+    "lon": 73.7774614,
+    "type": "hospital",
+    "name": "Dr Aware Hospital"
+  },
+  {
+    "id": 3053925695,
+    "lat": 19.9827112,
+    "lon": 73.7776885,
+    "type": "hospital",
+    "name": "Nahush Eye Hospital"
+  },
+  {
+    "id": 3996711391,
+    "lat": 19.9978982,
+    "lon": 73.7859971,
+    "type": "hotel",
+    "name": "Royal Heritage"
+  },
+  {
+    "id": 3996732528,
+    "lat": 19.9990223,
+    "lon": 73.7826899,
+    "type": "hospital",
+    "name": "Dr Bapaye Hospital"
+  },
+  {
+    "id": 4071843004,
+    "lat": 20.005612,
+    "lon": 73.7857905,
+    "type": "hotel",
+    "name": "Panchvati Hotel"
+  },
+  {
+    "id": 4358920496,
+    "lat": 19.9674127,
+    "lon": 73.822852,
+    "type": "police",
+    "name": "Upnagar Police Station"
+  },
+  {
+    "id": 4358922473,
+    "lat": 19.9685224,
+    "lon": 73.8253308,
+    "type": "police",
+    "name": "Nehru Nagar Police Station"
+  },
+  {
+    "id": 4491649691,
+    "lat": 19.9971832,
+    "lon": 73.7918692,
+    "type": "hotel",
+    "name": "hotel #4491649691"
+  },
+  {
+    "id": 4757644922,
+    "lat": 19.984407,
+    "lon": 73.776653,
+    "type": "hospital",
+    "name": "hospital #4757644922"
+  },
+  {
+    "id": 4846719025,
+    "lat": 20.0066624,
+    "lon": 73.7848781,
+    "type": "pharmacy",
+    "name": "Wellness Forever"
+  },
+  {
+    "id": 4849889623,
+    "lat": 19.9962269,
+    "lon": 73.7791902,
+    "type": "hospital",
+    "name": "hospital #4849889623"
+  },
+  {
+    "id": 5447118540,
+    "lat": 19.9827257,
+    "lon": 73.755308,
+    "type": "hospital",
+    "name": "Dr.Paner Surgical Hospital",
+    "operator": "Dr.Paner Paras Chetan",
+    "address": "Trimurti-Kamatwade Road",
+    "phone": "+91 9823095425"
+  },
+  {
+    "id": 5518011266,
+    "lat": 20.0333978,
+    "lon": 73.8068545,
+    "type": "hotel",
+    "name": "Alwin Row House"
+  },
+  {
+    "id": 6221175586,
+    "lat": 20.0129437,
+    "lon": 73.7934757,
+    "type": "hotel",
+    "name": "hotel #6221175586"
+  },
+  {
+    "id": 7041055349,
+    "lat": 19.9908377,
+    "lon": 73.779341,
+    "type": "hospital",
+    "name": "Dr. Suryawanshi Eye Hospital"
+  },
+  {
+    "id": 7041066632,
+    "lat": 19.9886951,
+    "lon": 73.7221402,
+    "type": "hospital",
+    "name": "Sarthak Hospital, Nashik"
+  },
+  {
+    "id": 7041093725,
+    "lat": 19.9820078,
+    "lon": 73.7453198,
+    "type": "hospital",
+    "name": "Aashirwad Hospital, Nashik"
+  },
+  {
+    "id": 7042991453,
+    "lat": 19.9885866,
+    "lon": 73.7846356,
+    "type": "hospital",
+    "name": "Arihant Hospital, Nashik"
+  },
+  {
+    "id": 7043011303,
+    "lat": 19.9551579,
+    "lon": 73.7575868,
+    "type": "hospital",
+    "name": "Vakratunda Multispeciality Hospital - Nasik"
+  },
+  {
+    "id": 7043015177,
+    "lat": 20.0125455,
+    "lon": 73.7562639,
+    "type": "hospital",
+    "name": "Nerlikar Hospital and Research Centre"
+  },
+  {
+    "id": 7043017175,
+    "lat": 20.006418,
+    "lon": 73.7689488,
+    "type": "hospital",
+    "name": "Chopda Medicare & Research Centre Pvt. Ltd’s - Magnum Heart Institute"
+  },
+  {
+    "id": 7043617930,
+    "lat": 20.0009172,
+    "lon": 73.7724497,
+    "type": "hospital",
+    "name": "Lele Hospital and Research Center Pvt Ltd",
+    "operator": "DR.PUSHKAR LELE",
+    "address": "KULKARNI COLONY,SHARANPUR ROAD"
+  },
+  {
+    "id": 7044356003,
+    "lat": 20.0038107,
+    "lon": 73.7755135,
+    "type": "hospital",
+    "name": "Prasanna Balrugnalay and Research Centre"
+  },
+  {
+    "id": 7044490657,
+    "lat": 19.9869925,
+    "lon": 73.7852164,
+    "type": "hospital",
+    "name": "Vasan Eye Care Hospital, Nasik"
+  },
+  {
+    "id": 7045252536,
+    "lat": 19.9996923,
+    "lon": 73.7833911,
+    "type": "hospital",
+    "name": "Dr A.K.Pawar Institute of Obstetrics, Gynecology and Reproductive Medicine"
+  },
+  {
+    "id": 7045750041,
+    "lat": 19.987973,
+    "lon": 73.7822418,
+    "type": "hospital",
+    "name": "Shreeya Hospital"
+  },
+  {
+    "id": 7045823769,
+    "lat": 20.0027823,
+    "lon": 73.7752707,
+    "type": "hospital",
+    "name": "Sushrut Hospital, Nashik"
+  },
+  {
+    "id": 7045917537,
+    "lat": 19.9778567,
+    "lon": 73.8106236,
+    "type": "hospital",
+    "name": "Muktai Hospital, Jalgaon"
+  },
+  {
+    "id": 7045980535,
+    "lat": 19.9903392,
+    "lon": 73.7356223,
+    "type": "hospital",
+    "name": "Dr. Karad Hospital"
+  },
+  {
+    "id": 7047817984,
+    "lat": 19.9826909,
+    "lon": 73.8026011,
+    "type": "hospital",
+    "name": "Suvichar Hospital Pvt. Ltd"
+  },
+  {
+    "id": 7047924965,
+    "lat": 20.0004043,
+    "lon": 73.7776136,
+    "type": "hospital",
+    "name": "Sunrise Hospital, Nashik",
+    "operator": "DR.KUNAL JADAHV",
+    "address": "SUYOJITMODER POINT,SHARANPUR ROAD"
+  },
+  {
+    "id": 7048040165,
+    "lat": 19.9858163,
+    "lon": 73.7818252,
+    "type": "hospital",
+    "name": "Indorewala ENT Hospital"
+  },
+  {
+    "id": 7048172476,
+    "lat": 19.9921727,
+    "lon": 73.7835663,
+    "type": "hospital",
+    "name": "Sudarshan Hospital"
+  },
+  {
+    "id": 7048425352,
+    "lat": 19.9675714,
+    "lon": 73.7684003,
+    "type": "hospital",
+    "name": "Shrinivas Multispeciality Hospital"
+  },
+  {
+    "id": 7048425359,
+    "lat": 20.0130312,
+    "lon": 73.7711117,
+    "type": "hospital",
+    "name": "Sukhamte Maternity Home"
+  },
+  {
+    "id": 7048498760,
+    "lat": 19.9880209,
+    "lon": 73.7818341,
+    "type": "hospital",
+    "name": "Dr Ganorkar Hospital"
+  },
+  {
+    "id": 7048504195,
+    "lat": 20.0016885,
+    "lon": 73.7758031,
+    "type": "hospital",
+    "name": "Sai Hospital ( Saphalya Pvt. Ltd.,)"
+  },
+  {
+    "id": 7048874945,
+    "lat": 19.9884752,
+    "lon": 73.7899759,
+    "type": "hospital",
+    "name": "Nasik Health Care and Research Centre Pvt.Ltd"
+  },
+  {
+    "id": 7048928936,
+    "lat": 19.9999141,
+    "lon": 73.7841488,
+    "type": "hospital",
+    "name": "Shree Saibaba Heart Insititue and Research Center Pvt. Ltd."
+  },
+  {
+    "id": 7049050295,
+    "lat": 20.0082351,
+    "lon": 73.7866621,
+    "type": "hospital",
+    "name": "Supe Heart & Diabetics Hospital and Research C"
+  },
+  {
+    "id": 7049054304,
+    "lat": 19.9978876,
+    "lon": 73.7832248,
+    "type": "hospital",
+    "name": "Birla Super Speciality Eye Hospital and Lasik Centre",
+    "phone": "02532505666"
+  },
+  {
+    "id": 7049154744,
+    "lat": 19.9802987,
+    "lon": 73.7820715,
+    "type": "hospital",
+    "name": "Barde Maternity Hospital"
+  },
+  {
+    "id": 7049188650,
+    "lat": 20.0089175,
+    "lon": 73.7857367,
+    "type": "hospital",
+    "name": "Chaitanya Nursing Home"
+  },
+  {
+    "id": 7049770679,
+    "lat": 19.9850043,
+    "lon": 73.749032,
+    "type": "hospital",
+    "name": "Sukhakarta Hospital"
+  },
+  {
+    "id": 7049880700,
+    "lat": 20.0102174,
+    "lon": 73.7932442,
+    "type": "hospital",
+    "name": "Shraddha Eye Hospital"
+  },
+  {
+    "id": 7050280708,
+    "lat": 20.014716,
+    "lon": 73.7966748,
+    "type": "hospital",
+    "name": "Sanjeevani Criticare and Research Centre Pvt Ltd",
+    "address": "NARAYAN SANKUL,NEAR MAHALAXMI TALKIES"
+  },
+  {
+    "id": 7050321638,
+    "lat": 20.0055292,
+    "lon": 73.7772522,
+    "type": "hospital",
+    "name": "Sparsh Hospital"
+  },
+  {
+    "id": 7050624423,
+    "lat": 20.0123987,
+    "lon": 73.8055301,
+    "type": "hospital",
+    "name": "Dr. Upasani Maternity and Nursing Home",
+    "operator": "Dr.Upasani",
+    "address": "Hirawadi Road"
+  },
+  {
+    "id": 7051137474,
+    "lat": 19.9781346,
+    "lon": 73.7773159,
+    "type": "hospital",
+    "name": "Usha Hospital, Nashik"
+  },
+  {
+    "id": 7051167330,
+    "lat": 19.9984105,
+    "lon": 73.7711187,
+    "type": "hospital",
+    "name": "Shinge Superspeciality Hospital"
+  }
+]

@@ -1,0 +1,211 @@
+import type { OperationalAlert, IncidentReport, HistoricalEventRecord } from "@/contracts/report-history.types";
+import type { SitePremises } from "@/contracts/organization-asset.types";
+
+export const MOCK_OPERATIONAL_ALERTS: OperationalAlert[] = [
+  {
+    id: "alert-001",
+    title: "Sacred Basin Ghats Peak Choke Alert",
+    category: "crowd_density",
+    severity: "critical",
+    timestamp: "14:32 IST",
+    locationName: "Ramkund Sacred Basin — Ghat Steps 3 & 4",
+    zoneId: "zone-ramkund",
+    metricCurrent: 6.8,
+    metricThreshold: 4.5,
+    metricUnit: "ppl/m²",
+    status: "active",
+  },
+  {
+    id: "alert-002",
+    title: "East Arterial Axis Congestion Hold",
+    category: "road_blockage",
+    severity: "warning",
+    timestamp: "14:35 IST",
+    locationName: "Panchavati Road Junction & Malviya Chowk",
+    zoneId: "zone-ramkund",
+    metricCurrent: 88,
+    metricThreshold: 75,
+    metricUnit: "% capacity",
+    status: "active",
+  },
+  {
+    id: "alert-003",
+    title: "Transit Evacuation Choke at West Exit B",
+    category: "egress_choke",
+    severity: "warning",
+    timestamp: "14:38 IST",
+    locationName: "Godavari North Concourse",
+    zoneId: "zone-rail",
+    metricCurrent: 5.2,
+    metricThreshold: 4.0,
+    metricUnit: "ppl/m²",
+    status: "acknowledged",
+  },
+  {
+    id: "alert-004",
+    title: "CCTV Node #14 Signal Fluctuation",
+    category: "camera_offline",
+    severity: "informational",
+    timestamp: "14:20 IST",
+    locationName: "Old Bridge Sector A",
+    zoneId: "zone-gangapur",
+    metricCurrent: 12,
+    metricThreshold: 25,
+    metricUnit: "fps",
+    status: "resolved",
+  },
+];
+
+export const MOCK_HISTORICAL_EVENTS: HistoricalEventRecord[] = [
+  {
+    id: "hist-001",
+    title: "Shahi Snan Day 1 — Simhastha Kumbh 2026",
+    type: "festival",
+    siteName: "Nashik Ramkund Sacred Basin",
+    dateStart: "2026-09-18",
+    dateEnd: "2026-09-19",
+    totalFootfallEstimate: 420000,
+    maxPressureIndex: 94,
+    status: "resolved",
+    reportId: "rep-2026-001",
+  },
+  {
+    id: "hist-002",
+    title: "Farmers Union Peaceful Demonstration",
+    type: "protest",
+    siteName: "District Collectorate Highway Junction",
+    dateStart: "2026-08-12",
+    dateEnd: "2026-08-12",
+    totalFootfallEstimate: 14500,
+    maxPressureIndex: 78,
+    status: "resolved",
+    reportId: "rep-2026-002",
+  },
+  {
+    id: "hist-003",
+    title: "Regional Cricket Finals Fan March",
+    type: "commercial_gathering",
+    siteName: "Mahatma Gandhi Road Axis",
+    dateStart: "2026-07-04",
+    dateEnd: "2026-07-04",
+    totalFootfallEstimate: 38000,
+    maxPressureIndex: 71,
+    status: "archived",
+  },
+];
+
+export const MOCK_INCIDENT_REPORTS: IncidentReport[] = [
+  {
+    reportId: "rep-2026-001",
+    incidentId: "inc-shahi-snan-1",
+    incidentName: "Shahi Snan Primary Ghat Surge & Green Corridor Activation",
+    organizationId: "gov-police-nashik",
+    environment: "open_public",
+    startTime: "2026-09-18T04:00:00Z",
+    endTime: "2026-09-18T18:30:00Z",
+    peakCrowdCount: 84200,
+    peakDensitySqm: 7.1,
+    criticalAlertCount: 4,
+    authorizedStrategies: [
+      "Staggered Hold-and-Release Gates at Ramkund Concourse",
+      "Dynamic Ambulance Green Corridor along Trimbak Road",
+      "Panchavati One-Way Pedestrian Loop Deployment",
+    ],
+    operatorBadgeId: "MH-PUM-8841 (Dy. Comm. Rajesh Mane)",
+    summaryExecutive:
+      "Crowd buildup at primary ghat reached severe surge levels at 07:15 IST due to auspicious snan window. Coordinated loop diversions were deployed, safely clearing arterial bottleneck points in 42 minutes without incident.",
+    timelineChronology: [
+      { timestamp: "04:30 IST", description: "City cameras flagged rapid crowd buildup at Panchavati bridge.", source: "telemetry" },
+      { timestamp: "05:15 IST", description: "Duty Officer authorized response plan: Hold-and-Release Gates.", source: "operator" },
+      { timestamp: "06:40 IST", description: "Medical emergency unit requested green corridor for critical transport.", source: "telemetry" },
+      { timestamp: "07:22 IST", description: "Field teams rerouted general egress to Ramsetu axis; crowd flow returned to safe levels.", source: "ai_planner" },
+      { timestamp: "18:30 IST", description: "Operational debrief signed off by Deputy Commissioner.", source: "operator" },
+    ],
+    complianceSignoff: {
+      signedBy: "Rajesh Mane, IPS",
+      signedAt: "2026-09-18T19:00:00Z",
+      digestHash: "sha256-e9b441f92e2ca9b014389f4bce811d",
+    },
+  },
+];
+
+export const MOCK_PRIVATE_PREMISES: SitePremises[] = [
+  {
+    id: "site-apollo-nashik",
+    name: "Apollo Super Specialty Campus Nashik",
+    organizationId: "org-apollo-health",
+    category: "indoor_facility",
+    locationCoordinates: [73.7898, 19.9975],
+    address: "Mumbai-Agra Highway, Panchavati Outskirts, Nashik",
+    buildings: [
+      {
+        id: "bldg-emergency-trauma",
+        name: "Trauma & Emergency Care Center",
+        siteId: "site-apollo-nashik",
+        address: "Block A, Apollo Campus",
+        floors: [
+          {
+            floorId: "floor-ground-trauma",
+            floorNumber: 0,
+            label: "Ground Floor — Triage & Ambulance Bay",
+            zones: [
+              {
+                id: "zone-amb-bay",
+                name: "Ambulance Arrival Deck",
+                capacityMax: 80,
+                currentDensity: 1.4,
+                status: "nominal",
+                cameraIds: ["cam-amb-01", "cam-amb-02"],
+                sensorIds: ["sens-turnstile-01"],
+              },
+              {
+                id: "zone-triage-lobby",
+                name: "Primary Triage Waiting Lobby",
+                capacityMax: 150,
+                currentDensity: 3.9,
+                status: "elevated",
+                cameraIds: ["cam-triage-01"],
+                sensorIds: ["sens-ir-triage"],
+              },
+            ],
+            evacuationRoutes: [
+              {
+                id: "evac-bay-east",
+                label: "Direct Concourse to Secondary Ward",
+                flowCapacityPerHour: 1800,
+                recommended: true,
+                pathSvgCoordinates: "M 50 150 L 250 150 L 450 80",
+              },
+            ],
+          },
+          {
+            floorId: "floor-level-1-icu",
+            floorNumber: 1,
+            label: "Level 1 — Critical Care Units",
+            zones: [
+              {
+                id: "zone-icu-corridor",
+                name: "ICU Access Hallway",
+                capacityMax: 40,
+                currentDensity: 0.6,
+                status: "nominal",
+                cameraIds: ["cam-icu-01"],
+                sensorIds: [],
+              },
+            ],
+            evacuationRoutes: [
+              {
+                id: "evac-stairwell-north",
+                label: "Fire Stairwell North Egress",
+                flowCapacityPerHour: 900,
+                recommended: true,
+                pathSvgCoordinates: "M 400 50 L 400 350",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+    openZones: [],
+  },
+];
